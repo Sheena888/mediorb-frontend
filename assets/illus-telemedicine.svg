@@ -1,0 +1,48 @@
+<svg viewBox="0 0 480 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A patient consulting a doctor by video">
+  <defs>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0077B6"/><stop offset="1" stop-color="#00A89C"/>
+    </linearGradient>
+    <linearGradient id="tg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1DC4C8"/><stop offset="1" stop-color="#8FD3F4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="240" cy="200" r="180" fill="#ffffff" opacity="0.10"/>
+  <circle cx="240" cy="200" r="135" fill="#ffffff" opacity="0.08"/>
+  <!-- phone -->
+  <rect x="150" y="70" width="180" height="270" rx="26" fill="#ffffff"/>
+  <rect x="150" y="70" width="180" height="270" rx="26" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="166" y="92" width="148" height="150" rx="14" fill="url(#tg)"/>
+  <!-- doctor avatar in video -->
+  <circle cx="240" cy="150" r="34" fill="#ffffff" opacity="0.95"/>
+  <circle cx="240" cy="140" r="14" fill="#0E8E85"/>
+  <path d="M214 178c2-18 13-26 26-26s24 8 26 26z" fill="#0E8E85"/>
+  <rect x="206" y="206" width="68" height="10" rx="5" fill="#ffffff" opacity="0.9"/>
+  <rect x="218" y="222" width="44" height="8" rx="4" fill="#ffffff" opacity="0.6"/>
+  <!-- chat bubble -->
+  <rect x="172" y="258" width="92" height="26" rx="13" fill="#EAF2F8"/>
+  <circle cx="186" cy="271" r="3" fill="#0077B6"/><circle cx="198" cy="271" r="3" fill="#0077B6"/><circle cx="210" cy="271" r="3" fill="#0077B6"/>
+  <!-- call button -->
+  <circle cx="291" cy="300" r="18" fill="#0A9B8C"/>
+  <path d="M285 300c0-3 3-6 6-6s6 3 6 6-3 6-6 6-6-3-6-6z" fill="#fff" opacity="0.2"/>
+  <path d="M286 297c4 5 5 6 10 6l-2 3c-5 0-9-4-10-7z" fill="#fff"/>
+  <!-- floating heartbeat card -->
+  <g>
+    <rect x="60" y="120" width="116" height="56" rx="14" fill="#ffffff"/>
+    <path d="M74 148h10l6-12 8 22 6-14h16" stroke="#0A9B8C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="168" font-family="Mulish, sans-serif" font-size="10" fill="#6B7280">Vitals stable</text>
+  </g>
+  <!-- floating health-card chip -->
+  <g>
+    <rect x="306" y="230" width="118" height="74" rx="14" fill="url(#tg2)"/>
+    <rect x="318" y="244" width="50" height="8" rx="4" fill="#ffffff" opacity="0.9"/>
+    <rect x="318" y="258" width="80" height="6" rx="3" fill="#ffffff" opacity="0.6"/>
+    <circle cx="402" cy="288" r="9" fill="#ffffff"/>
+    <path d="M398 288l3 3 5-6" stroke="#0A9B8C" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- plus marks -->
+  <g fill="#ffffff" opacity="0.8">
+    <rect x="96" y="86" width="6" height="20" rx="3"/><rect x="89" y="93" width="20" height="6" rx="3"/>
+    <rect x="372" y="120" width="5" height="16" rx="2.5"/><rect x="366.5" y="125.5" width="16" height="5" rx="2.5"/>
+  </g>
+</svg>

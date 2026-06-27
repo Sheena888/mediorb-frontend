@@ -1,0 +1,158 @@
+/* ===================================================================
+   MediOrb Web - Design System
+   Single source of truth, derived from the MediOrb Design System doc.
+   Primary Teal #0A9B8C | Trust Blue #0077B6 | Mulish | 8px spacing
+   =================================================================== */
+
+:root {
+  /* Brand */
+  --primary: #0A9B8C;
+  --primary-bright: #1DC4C8;
+  --primary-deep: #00A89C;
+  --trust: #0077B6;
+  --ink: #212529;
+
+  /* Text */
+  --text-primary: #111827;
+  --text-secondary: #374151;
+  --text-muted: #6B7280;
+  --text-on-dark: #FDFDFA;
+
+  /* Surfaces */
+  --surface: #FFFFFF;
+  --surface-soft: #FAFAFA;
+  --bg: #F5F9FC;
+  --border: #E5E7EB;
+  --navy: #0D2B55;
+  --navy-2: #16386b;
+
+  /* Status */
+  --success: #00BB94;
+  --error: #D63031;
+  --warning: #FDCB6E;
+  --info: #004CEB;
+  --disabled: #BDBDBD;
+
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, #0077B6 0%, #00A89C 100%);
+  --grad-secondary: linear-gradient(135deg, #1DC4C8 0%, #8FD3F4 100%);
+  --grad-sidebar: linear-gradient(180deg, #0D2B55 0%, #16386b 100%);
+
+  /* Spacing (8px base) */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px;
+  --s-5: 20px; --s-6: 24px; --s-8: 32px; --s-10: 40px; --s-12: 48px;
+
+  /* Radius + shadow */
+  --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-xl: 20px; --r-full: 999px;
+  --shadow-sm: 0 1px 2px rgba(16,24,40,.06);
+  --shadow-md: 0 4px 16px rgba(16,24,40,.08);
+  --shadow-lg: 0 12px 32px rgba(13,43,85,.14);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: 'Mulish', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Type scale */
+.h1 { font-size: 32px; font-weight: 700; line-height: 40px; letter-spacing: -.02em; }
+.h2 { font-size: 28px; font-weight: 700; line-height: 36px; letter-spacing: -.01em; }
+.h3 { font-size: 24px; font-weight: 600; line-height: 32px; }
+.section-title { font-size: 20px; font-weight: 600; }
+.card-title { font-size: 18px; font-weight: 600; }
+.body-lg { font-size: 16px; font-weight: 400; }
+.body { font-size: 14px; font-weight: 400; }
+.small { font-size: 12px; font-weight: 400; }
+.caption { font-size: 10px; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; }
+
+a { color: var(--trust); text-decoration: none; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  font-family: inherit; font-size: 15px; font-weight: 700;
+  padding: 12px 20px; border-radius: var(--r-md); border: 1px solid transparent;
+  cursor: pointer; transition: transform .04s ease, box-shadow .2s ease, background .2s ease;
+  white-space: nowrap;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--grad-primary); color: #fff; box-shadow: var(--shadow-md); }
+.btn-primary:hover { box-shadow: var(--shadow-lg); }
+.btn-solid { background: var(--primary); color: #fff; }
+.btn-solid:hover { background: #098a7d; }
+.btn-ghost { background: transparent; color: var(--primary); border-color: var(--border); }
+.btn-ghost:hover { background: #f0fbfa; border-color: var(--primary); }
+.btn-block { width: 100%; }
+.btn[disabled] { background: var(--disabled); color: #fff; cursor: not-allowed; box-shadow: none; }
+
+/* Inputs */
+.field { margin-bottom: var(--s-4); }
+.label { display: block; font-size: 13px; font-weight: 600; color: var(--text-secondary); margin-bottom: 6px; }
+.input {
+  width: 100%; font-family: inherit; font-size: 15px; color: var(--text-primary);
+  padding: 13px 14px; border: 1px solid var(--border); border-radius: var(--r-md);
+  background: #fff; transition: border-color .15s ease, box-shadow .15s ease;
+}
+.input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 4px rgba(10,155,140,.12); }
+.input::placeholder { color: #9CA3AF; }
+
+/* Cards */
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r-lg); box-shadow: var(--shadow-sm); padding: var(--s-5);
+}
+.card-pad-lg { padding: var(--s-6); }
+
+/* Badges */
+.badge {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700;
+  padding: 4px 10px; border-radius: var(--r-full);
+}
+.badge-success { background: #e6f9f3; color: #047857; }
+.badge-warning { background: #fef6e0; color: #92660b; }
+.badge-info { background: #e7eefe; color: #1d4ed8; }
+.badge-muted { background: #eef1f5; color: #475569; }
+.badge-primary { background: #e3f6f4; color: #087f72; }
+
+/* Utility */
+.muted { color: var(--text-muted); }
+.center { text-align: center; }
+.row { display: flex; align-items: center; }
+.between { justify-content: space-between; }
+.gap-2 { gap: 8px; } .gap-3 { gap: 12px; } .gap-4 { gap: 16px; }
+.mt-2{margin-top:8px}.mt-3{margin-top:12px}.mt-4{margin-top:16px}.mt-6{margin-top:24px}
+.hidden { display: none !important; }
+.spin { width: 18px; height: 18px; border: 2px solid rgba(255,255,255,.4); border-top-color:#fff; border-radius: 50%; animation: sp .6s linear infinite; }
+@keyframes sp { to { transform: rotate(360deg); } }
+
+/* Toast */
+#toast {
+  position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(20px);
+  background: var(--ink); color: #fff; padding: 12px 18px; border-radius: var(--r-md);
+  font-size: 14px; font-weight: 600; box-shadow: var(--shadow-lg); opacity: 0;
+  transition: opacity .2s ease, transform .2s ease; z-index: 9999; pointer-events: none; max-width: 90vw;
+}
+#toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+#toast.err { background: var(--error); }
+#toast.ok { background: var(--success); }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* Aliases requested in design review (map onto the system above). */
+:root {
+  --secondary: #0077B6;
+  --space-xs: 4px;  --space-sm: 8px;  --space-md: 16px;  --space-lg: 24px;  --space-xl: 32px;
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px;
+  --transition-fast: .12s ease; --transition-normal: .2s ease; --transition-slow: .4s ease;
+  --z-dropdown: 1000; --z-sticky: 1020; --z-modal: 1050; --z-toast: 1080; --z-tooltip: 1090;
+  --shadow-scale-1: 0 1px 2px rgba(16,24,40,.06);
+  --shadow-scale-2: 0 4px 12px rgba(16,24,40,.08);
+  --shadow-scale-3: 0 12px 32px rgba(13,43,85,.14);
+  --container: 1180px;
+}

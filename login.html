@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign in - MediOrb</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/theme.css" />
+  <style>
+    .auth { display: grid; grid-template-columns: 1.05fr .95fr; min-height: 100vh; }
+    .auth-hero {
+      background: var(--grad-primary); color: #fff; padding: 56px 52px; display: flex; flex-direction: column; justify-content: space-between;
+      position: relative; overflow: hidden;
+    }
+    .auth-hero::after { content: ""; position: absolute; width: 420px; height: 420px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,.18), transparent 60%); right: -120px; bottom: -120px; }
+    .auth-brand { display: flex; align-items: center; gap: 12px; font-size: 24px; font-weight: 800; }
+    .auth-brand .orb { width: 22px; height: 22px; border-radius: 50%; background: var(--grad-secondary); box-shadow: 0 0 0 5px rgba(255,255,255,.18); }
+    .auth-hero h1 { font-size: 40px; line-height: 1.1; font-weight: 800; margin: 0 0 14px; letter-spacing: -.02em; max-width: 12ch; }
+    .auth-hero p { font-size: 16px; opacity: .92; max-width: 36ch; }
+    .auth-points { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+    .auth-point { display: flex; align-items: center; gap: 12px; font-size: 15px; opacity: .96; }
+    .auth-point .tick { width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,.2); display: flex; align-items: center; justify-content: center; font-weight: 800; }
+    .auth-form-wrap { display: flex; align-items: center; justify-content: center; padding: 40px 28px; }
+    .auth-card { width: 100%; max-width: 400px; }
+    .auth-card h1, .auth-card h2 { font-size: 28px; font-weight: 800; margin: 0 0 6px; }
+    .auth-sub { color: var(--text-muted); margin: 0 0 26px; }
+    .forgot { display: block; text-align: right; font-size: 13px; font-weight: 600; margin-top: 8px; }
+    .demo { margin-top: 22px; padding: 14px; border: 1px dashed var(--border); border-radius: 12px; background: #fff; font-size: 12.5px; color: var(--text-muted); }
+    .demo b { color: var(--text-secondary); }
+    .otp-input { letter-spacing: 10px; text-align: center; font-size: 22px; font-weight: 800; }
+    @media (max-width: 880px) { .auth { grid-template-columns: 1fr; } .auth-hero { display: none; } .auth-form-wrap { min-height: 100vh; } }
+  </style>
+
+
+
+
+
+
+
+
+  <meta name="description" content="Sign in to MediOrb to reach a doctor, manage your queue, and access your health record." />
+  <link rel="canonical" href="https://[PLACEHOLDER_DOMAIN]/login.html" />
+  <meta name="theme-color" content="#0A9B8C" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sign in - MediOrb" />
+  <meta property="og:description" content="Sign in to MediOrb to reach a doctor, manage your queue, and access your health record." />
+  <meta property="og:url" content="https://[PLACEHOLDER_DOMAIN]/login.html" />
+  <meta property="og:image" content="https://[PLACEHOLDER_DOMAIN]/assets/mediorb-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sign in - MediOrb" />
+  <meta name="twitter:description" content="Sign in to MediOrb to reach a doctor, manage your queue, and access your health record." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalOrganization",
+    "name": "MediOrb",
+    "description": "Telemedicine built for Nigeria: reach a verified doctor through your local chemist, with an offline health card and a queue reachable from any phone.",
+    "url": "https://[PLACEHOLDER_DOMAIN]/",
+    "logo": "https://[PLACEHOLDER_DOMAIN]/assets/mediorb-logo.png",
+    "email": "[PLACEHOLDER_EMAIL]",
+    "telephone": "[PLACEHOLDER_PHONE]",
+    "address": { "@type": "PostalAddress", "addressCountry": "NG", "streetAddress": "[PLACEHOLDER_ADDRESS]" },
+    "areaServed": "NG",
+    "availableLanguage": ["English","Hausa","Yoruba","Igbo","Pidgin"]
+  }
+  </script>
+</head>
+<body>
+  <div class="auth">
+    <section class="auth-hero">
+      <div class="auth-brand"><img src="/assets/mediorb-icon.png" alt="MediOrb" style="width:34px;height:34px;border-radius:9px;background:#fff;padding:3px;object-fit:contain"/> MediOrb</div>
+      <div>
+        <h1>Care from the chemist nearest you.</h1>
+        <p>Sign in to reach a doctor, manage your queue, and carry your health record wherever you go.</p>
+        <div class="auth-points">
+          <div class="auth-point"><span class="tick">✓</span> Book and join the queue in a few taps</div>
+          <div class="auth-point"><span class="tick">✓</span> Talk to a verified doctor by video</div>
+          <div class="auth-point"><span class="tick">✓</span> An offline health card you can trust</div>
+        </div>
+      </div>
+      <div class="caption" style="opacity:.7">Smart healthcare access for everyone</div>
+    </section>
+
+    <section class="auth-form-wrap">
+      <div class="auth-card">
+        <!-- Step 1: credentials -->
+        <div id="step-login">
+          <h2>Welcome back</h2>
+          <p class="auth-sub">Sign in to continue to MediOrb.</p>
+          <div class="field">
+            <label class="label" for="email">Email</label>
+            <input class="input" id="email" type="email" placeholder="you@example.com" autocomplete="email" />
+          </div>
+          <div class="field">
+            <label class="label" for="password">Password</label>
+            <input class="input" id="password" type="password" placeholder="Your password" autocomplete="current-password" />
+            <a class="forgot" href="/forgot-password.html">Forgot password?</a>
+          </div>
+          <button class="btn btn-primary btn-block" id="loginBtn">Sign in</button>
+          <div class="demo">
+            <b>Demo accounts</b> (password <b>Password123</b>):<br />
+            admin@mediorb.test &middot; amina@mediorb.test &middot; pmv@mediorb.test &middot; doctor@mediorb.test
+          </div>
+          <p class="center mt-4 small muted">New here? <a href="/signup.html">Create a patient account</a></p>
+        </div>
+
+        <!-- Step 2: OTP (only when 2FA is enabled) -->
+        <div id="step-otp" class="hidden">
+          <h2>Enter your code</h2>
+          <p class="auth-sub">We sent a 6-digit code to <span id="otpPhone"></span>.</p>
+          <div id="otpBanner" class="hidden" style="background:#fff7e6;border:1px dashed #e0a93a;color:#92660b;border-radius:12px;padding:12px 14px;font-weight:700;margin-bottom:16px"></div>
+          <div class="field">
+            <label class="label" for="otp">Verification code</label>
+            <input class="input otp-input" id="otp" inputmode="numeric" maxlength="6" placeholder="000000" />
+          </div>
+          <button class="btn btn-primary btn-block" id="otpBtn">Verify and continue</button>
+          <button class="btn btn-ghost btn-block mt-3" id="otpBack">Back</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book - MediOrb</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/theme.css" /><link rel="stylesheet" href="/css/shell.css" />
+  <style>
+    .steps { display:flex; gap:8px; margin-bottom:22px; }
+    .step-pip { flex:1; height:6px; border-radius:99px; background:var(--border); }
+    .step-pip.done { background:var(--primary); }
+    .opt { display:flex; align-items:center; justify-content:space-between; padding:14px 16px; border:1px solid var(--border); border-radius:12px; cursor:pointer; margin-bottom:10px; background:#fff; transition:.12s; }
+    .opt:hover { border-color:var(--primary); }
+    .opt.sel { border-color:var(--primary); box-shadow:0 0 0 3px rgba(10,155,140,.12); background:#f4fbfa; }
+    .opt .nm { font-weight:700; }
+    .slots { display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:10px; }
+    .slot { padding:11px 8px; text-align:center; border:1px solid var(--border); border-radius:10px; cursor:pointer; font-weight:700; background:#fff; }
+    .slot.sel { background:var(--primary); color:#fff; border-color:var(--primary); }
+    .stepbox { max-width:560px; }
+    .navbtns { display:flex; gap:12px; margin-top:22px; }
+  </style>
+
+
+<meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="MediOrb healthcare platform workspace. Secure access for patients, chemists, doctors, and administrators." />
+  <link rel="canonical" href="https://[PLACEHOLDER_DOMAIN]/patient/book.html" />
+  <meta name="theme-color" content="#0A9B8C" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Book - MediOrb" />
+  <meta property="og:description" content="MediOrb healthcare platform workspace. Secure access for patients, chemists, doctors, and administrators." />
+  <meta property="og:url" content="https://[PLACEHOLDER_DOMAIN]/patient/book.html" />
+  <meta property="og:image" content="https://[PLACEHOLDER_DOMAIN]/assets/mediorb-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Book - MediOrb" />
+  <meta name="twitter:description" content="MediOrb healthcare platform workspace. Secure access for patients, chemists, doctors, and administrators." />
+</head>
+<body>
+  <div id="app"></div>
+  <script src="/js/config.js"></script><script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script><script src="/js/patient-shell.js"></script>
+  <script src="/js/patient-book.js"></script>
+</body>
+</html>

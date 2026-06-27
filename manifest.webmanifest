@@ -1,0 +1,13 @@
+{
+  "name": "MediOrb",
+  "short_name": "MediOrb",
+  "description": "Quality care from the chemist nearest you.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F5F9FC",
+  "theme_color": "#0A9B8C",
+  "icons": [
+    { "src": "/assets/favicon.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - MediOrb</title>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/theme.css" />
+  <link rel="stylesheet" href="/css/site.css" />
+
+
+
+
+
+
+
+
+  <meta name="description" content="Get in touch with the MediOrb team about partnerships, onboarding, or support." />
+  <link rel="canonical" href="https://[PLACEHOLDER_DOMAIN]/contact.html" />
+  <meta name="theme-color" content="#0A9B8C" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact - MediOrb" />
+  <meta property="og:description" content="Get in touch with the MediOrb team about partnerships, onboarding, or support." />
+  <meta property="og:url" content="https://[PLACEHOLDER_DOMAIN]/contact.html" />
+  <meta property="og:image" content="https://[PLACEHOLDER_DOMAIN]/assets/mediorb-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact - MediOrb" />
+  <meta name="twitter:description" content="Get in touch with the MediOrb team about partnerships, onboarding, or support." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalOrganization",
+    "name": "MediOrb",
+    "description": "Telemedicine built for Nigeria: reach a verified doctor through your local chemist, with an offline health card and a queue reachable from any phone.",
+    "url": "https://[PLACEHOLDER_DOMAIN]/",
+    "logo": "https://[PLACEHOLDER_DOMAIN]/assets/mediorb-logo.png",
+    "email": "[PLACEHOLDER_EMAIL]",
+    "telephone": "[PLACEHOLDER_PHONE]",
+    "address": { "@type": "PostalAddress", "addressCountry": "NG", "streetAddress": "[PLACEHOLDER_ADDRESS]" },
+    "areaServed": "NG",
+    "availableLanguage": ["English","Hausa","Yoruba","Igbo","Pidgin"]
+  }
+  </script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+
+  <section class="hero-band page-header-photo">
+    <div class="ph-img"><img src="https://images.unsplash.com/photo-1666887360680-9dc27a1d2753?auto=format&fit=crop&w=1600&q=80" alt="A health worker with a patient"/></div>
+    <div class="hero-inner page-hero">
+      <h1>Get in touch.</h1>
+      <p>Questions about MediOrb, partnerships, or onboarding your chemist or clinic? We would love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="contact-grid">
+      <!-- Contact info (placeholders to replace) -->
+      <div>
+        <div class="section-eyebrow">Reach us</div>
+        <div class="section-h" style="font-size:26px">Contact details</div>
+        <div class="grid gap-3" style="margin-top:20px">
+          <div class="info-card"><div class="ico">&#9993;</div>
+            <div><div style="font-weight:800">Email</div><div class="ph">[PLACEHOLDER_EMAIL]</div></div></div>
+          <div class="info-card"><div class="ico">&#128222;</div>
+            <div><div style="font-weight:800">Phone</div><div class="ph">[PLACEHOLDER_PHONE]</div></div></div>
+          <div class="info-card"><div class="ico">&#128205;</div>
+            <div><div style="font-weight:800">Office</div><div class="ph">[PLACEHOLDER_ADDRESS]</div></div></div>
+          <div class="info-card"><div class="ico">&#128172;</div>
+            <div><div style="font-weight:800">Hours</div><div class="ph">[PLACEHOLDER_WORKING_HOURS]</div></div></div>
+        </div>
+        <iframe title="MediOrb location" class="map-embed"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=3.3092%2C6.4544%2C3.4492%2C6.5944&layer=mapnik&marker=6.5244%2C3.3792"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p class="small muted" style="margin-top:8px">Map centered on Lagos by default. Replace the coordinates in the embed with your office location.</p>
+      </div>
+
+      <!-- Contact form -->
+      <div class="card card-pad-lg" style="align-self:start">
+        <div class="card-title">Send a message</div>
+        <p class="muted small" style="margin-top:4px">We will get back to you at the email you provide.</p>
+        <div class="two" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px">
+          <div class="field"><label class="label">Name</label><input class="input" id="cName" /></div>
+          <div class="field"><label class="label">Email</label><input class="input" id="cEmail" type="email" /></div>
+        </div>
+        <div class="field"><label class="label">Subject</label><input class="input" id="cSubject" /></div>
+        <div class="field"><label class="label">Message</label><textarea class="input" id="cMessage" rows="6"></textarea></div>
+        <button class="btn btn-primary btn-block" id="sendBtn">Send message</button>
+        <div id="formNote" class="mt-3"></div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer id="site-footer"></footer>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/site.js"></script>
+  <script>
+    (function () {
+      // Placeholder address to wire your real inbox or backend to later.
+      var CONTACT_TO = "[PLACEHOLDER_EMAIL]";
+      var $ = function (id) { return document.getElementById(id); };
+      $("sendBtn").onclick = function () {
+        var name = $("cName").value.trim(), email = $("cEmail").value.trim();
+        var subject = $("cSubject").value.trim(), msg = $("cMessage").value.trim();
+        if (!name || !email || !msg) { window.UI && window.UI.toast ? UI.toast("Please fill name, email, and message", "err") : alert("Please fill name, email, and message"); return; }
+        // Opens the visitor's mail app addressed to your inbox. Replace CONTACT_TO
+        // above, or swap this for a real backend/contact endpoint when ready.
+        var body = encodeURIComponent("From: " + name + " <" + email + ">\n\n" + msg);
+        var sub = encodeURIComponent(subject || "MediOrb enquiry");
+        window.location.href = "mailto:" + CONTACT_TO + "?subject=" + sub + "&body=" + body;
+        $("formNote").innerHTML = '<div class="card" style="background:#effbf7;border-color:#bfeee3">Opening your mail app to send. If nothing happens, email us at <b>' + CONTACT_TO + '</b>.</div>';
+      };
+    })();
+  </script>
+</body>
+</html>

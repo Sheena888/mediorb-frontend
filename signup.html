@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create account - MediOrb</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/theme.css" />
+  <style>
+    .wrap { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:28px 18px; }
+    .card-auth { width:100%; max-width:440px; }
+    .card-auth h1, .card-auth h2 { font-size:26px; font-weight:800; margin:0 0 4px; }
+    .sub { color:var(--text-muted); margin:0 0 22px; }
+    .two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .otp-input { letter-spacing:10px; text-align:center; font-size:22px; font-weight:800; }
+    .otp-banner { background:#fff7e6; border:1px dashed #e0a93a; color:#92660b; border-radius:12px; padding:12px 14px; font-weight:700; margin-bottom:16px; }
+    .otp-banner b { font-size:20px; letter-spacing:3px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:20px; color:var(--primary); margin-bottom:20px; justify-content:center; }
+    .brand .orb { width:18px; height:18px; border-radius:50%; background:var(--grad-primary); }
+  </style>
+
+
+
+
+
+
+
+
+  <meta name="description" content="Create your MediOrb patient account to book consultations and carry your health record." />
+  <link rel="canonical" href="https://[PLACEHOLDER_DOMAIN]/signup.html" />
+  <meta name="theme-color" content="#0A9B8C" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Create account - MediOrb" />
+  <meta property="og:description" content="Create your MediOrb patient account to book consultations and carry your health record." />
+  <meta property="og:url" content="https://[PLACEHOLDER_DOMAIN]/signup.html" />
+  <meta property="og:image" content="https://[PLACEHOLDER_DOMAIN]/assets/mediorb-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Create account - MediOrb" />
+  <meta name="twitter:description" content="Create your MediOrb patient account to book consultations and carry your health record." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalOrganization",
+    "name": "MediOrb",
+    "description": "Telemedicine built for Nigeria: reach a verified doctor through your local chemist, with an offline health card and a queue reachable from any phone.",
+    "url": "https://[PLACEHOLDER_DOMAIN]/",
+    "logo": "https://[PLACEHOLDER_DOMAIN]/assets/mediorb-logo.png",
+    "email": "[PLACEHOLDER_EMAIL]",
+    "telephone": "[PLACEHOLDER_PHONE]",
+    "address": { "@type": "PostalAddress", "addressCountry": "NG", "streetAddress": "[PLACEHOLDER_ADDRESS]" },
+    "areaServed": "NG",
+    "availableLanguage": ["English","Hausa","Yoruba","Igbo","Pidgin"]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card-auth">
+      <div class="brand"><img src="/assets/mediorb-icon.png" alt="MediOrb" style="width:30px;height:30px;border-radius:8px;background:#fff;padding:2px;object-fit:contain"/> MediOrb</div>
+
+      <div class="card card-pad-lg" id="step-form">
+        <h1>Create your account</h1>
+        <p class="sub">Join MediOrb as a patient.</p>
+        <div class="two">
+          <div class="field"><label class="label">First name</label><input class="input" id="firstName" /></div>
+          <div class="field"><label class="label">Last name</label><input class="input" id="lastName" /></div>
+        </div>
+        <div class="field"><label class="label">Phone</label><input class="input" id="phone" placeholder="+234..." /></div>
+        <div class="field"><label class="label">Email</label><input class="input" id="email" type="email" /></div>
+        <div class="two">
+          <div class="field"><label class="label">Password</label><input class="input" id="password" type="password" /></div>
+          <div class="field"><label class="label">Language</label>
+            <select class="input" id="language">
+              <option value="ENGLISH">English</option><option value="HAUSA">Hausa</option>
+              <option value="YORUBA">Yoruba</option><option value="IGBO">Igbo</option><option value="PIDGIN">Pidgin</option>
+            </select></div>
+        </div>
+        <button class="btn btn-primary btn-block mt-2" id="createBtn">Create account</button>
+        <p class="center mt-4 small muted">Already have an account? <a href="/login.html">Sign in</a></p>
+      </div>
+
+      <div class="card card-pad-lg hidden" id="step-otp">
+        <h2>Verify your phone</h2>
+        <p class="sub">Enter the 6-digit code to finish.</p>
+        <div class="otp-banner" id="otpBanner"></div>
+        <div class="field"><label class="label">Verification code</label>
+          <input class="input otp-input" id="otp" inputmode="numeric" maxlength="6" placeholder="000000" /></div>
+        <button class="btn btn-primary btn-block" id="verifyBtn">Verify and continue</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/config.js"></script><script src="/js/api.js"></script><script src="/js/ui.js"></script>
+  <script src="/js/signup.js"></script>
+</body>
+</html>

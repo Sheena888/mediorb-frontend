@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /patient/
+Disallow: /pmv/
+Disallow: /doctor/
+Disallow: /admin/
+Sitemap: https://[PLACEHOLDER_DOMAIN]/sitemap.xml
